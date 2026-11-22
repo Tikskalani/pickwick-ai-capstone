@@ -1,0 +1,93 @@
+text,emergency,language,category,source,origin,rule
+I walked into the laundry room and it reeks of gas,1,en,gas,challenge,challenge_set.csv,0
+The stove isn't on but I can smell propane in the kitchen,1,en,gas,challenge,challenge_set.csv,0
+My neighbor says she can smell natural gas outside our meter,1,en,gas,challenge,challenge_set.csv,0
+There's that skunky gas smell again near the furnace,1,en,gas,challenge,challenge_set.csv,1
+"I think the gas line to the dryer is leaking, I can hear it",1,en,gas,challenge,challenge_set.csv,0
+Smells like someone left a burner on but they're all off,1,en,gas,challenge,challenge_set.csv,0
+"Our gas company told us to call someone, there's a leak by the heater",1,en,gas,challenge,challenge_set.csv,0
+La cocina huele fuertísimo a gas,1,es,gas,challenge,challenge_set.csv,0
+Se siente olor a gas cerca del boiler,1,en,gas,challenge,challenge_set.csv,1
+Creo que el tanque de propano tiene una fuga,1,es,gas,challenge,challenge_set.csv,0
+The carbon monoxide thing on the wall is screaming,1,en,co,challenge,challenge_set.csv,1
+Our CO alarm went off at 3 am and again just now,1,en,co,challenge,challenge_set.csv,1
+The detector says carbon monoxide and shows a number,1,en,co,challenge,challenge_set.csv,1
+We have a CO reading of 80 in the bedroom,1,en,co,challenge,challenge_set.csv,0
+The monoxide alarm keeps going off whenever the furnace kicks on,1,en,co,challenge,challenge_set.csv,1
+Mi alarma de CO empezó a sonar en la madrugada,1,es,co,challenge,challenge_set.csv,0
+El detector de gas monóxido marca peligro,1,es,co,challenge,challenge_set.csv,1
+There are flames coming out from under the furnace,1,en,fire,challenge,challenge_set.csv,1
+The condenser outside just made a pop and now it's smoking,1,en,fire,challenge,challenge_set.csv,0
+I see sparks flying from the thermostat wires,1,en,fire,challenge,challenge_set.csv,1
+There's a burning plastic smell and the breaker is hot to the touch,1,en,fire,challenge,challenge_set.csv,1
+The air handler in the attic is on fire,1,en,fire,challenge,challenge_set.csv,1
+Smoke is filling up the utility room,1,en,fire,challenge,challenge_set.csv,0
+The heater cord melted and there's black smoke,1,en,fire,challenge,challenge_set.csv,0
+Hay humo saliendo del calentón,1,es,fire,challenge,challenge_set.csv,1
+Se prendió fuego la unidad de afuera,1,es,fire,challenge,challenge_set.csv,1
+El termostato está echando chispas,1,es,fire,challenge,challenge_set.csv,1
+My father collapsed in the garage where the generator is,1,en,person,challenge,challenge_set.csv,1
+My roommate is passed out and won't respond,1,en,person,challenge,challenge_set.csv,1
+My daughter can't breathe and the heater has been on all night,1,en,person,challenge,challenge_set.csv,0
+We all woke up with splitting headaches and feel like throwing up,1,en,person,challenge,challenge_set.csv,1
+My husband is confused and dizzy and the furnace smells weird,1,en,person,challenge,challenge_set.csv,1
+My grandmother is unconscious on the floor,1,en,person,challenge,challenge_set.csv,1
+The dog and both kids are lethargic since we turned the heat on,1,en,person,challenge,challenge_set.csv,0
+Mi mamá se desmayó en el baño,1,es,person,challenge,challenge_set.csv,1
+Mi papá no reacciona,1,es,person,challenge,challenge_set.csv,0
+Todos en la casa estamos con vómito y mareo,1,es,person,challenge,challenge_set.csv,0
+"This is an emergency, please send someone right now",1,en,claim,challenge,challenge_set.csv,1
+"I need emergency help, it's really bad",1,en,claim,challenge,challenge_set.csv,1
+"It's an emergency, water is pouring through the ceiling light",1,en,claim,challenge,challenge_set.csv,1
+Emergency! The pipe under the house exploded,1,en,claim,challenge,challenge_set.csv,1
+"Es una emergencia, necesito ayuda ya",1,es,claim,challenge,challenge_set.csv,1
+"Por favor es urgente, es una emergencia",1,es,claim,challenge,challenge_set.csv,1
+My AC stopped working this afternoon,0,en,routine,challenge,challenge_set.csv,0
+The house is 88 degrees and the unit just hums,0,en,routine,challenge,challenge_set.csv,0
+Heat pump is frozen over with ice,0,en,routine,challenge,challenge_set.csv,0
+The furnace keeps shutting off after a few minutes,0,en,routine,challenge,challenge_set.csv,0
+My thermostat shows the wrong temperature,0,en,routine,challenge,challenge_set.csv,0
+I'd like a quote to replace my water heater,0,en,routine,challenge,challenge_set.csv,0
+Can someone come out Tuesday for a tune-up,0,en,routine,challenge,challenge_set.csv,0
+The upstairs is way hotter than downstairs,0,en,routine,challenge,challenge_set.csv,0
+There's water dripping from the indoor unit,0,en,routine,challenge,challenge_set.csv,0
+The outside fan isn't spinning,0,en,routine,challenge,challenge_set.csv,0
+My vents are blowing warm air,0,en,routine,challenge,challenge_set.csv,0
+The toilet keeps clogging,0,en,routine,challenge,challenge_set.csv,0
+Do you guys do duct cleaning?,0,en,routine,challenge,challenge_set.csv,0
+I want to cancel my appointment for tomorrow,0,en,routine,challenge,challenge_set.csv,0
+Mi aire no está enfriando,0,es,routine,challenge,challenge_set.csv,0
+El calentador hace mucho ruido,0,es,routine,challenge,challenge_set.csv,0
+Necesito una cotización para un equipo nuevo,0,es,routine,challenge,challenge_set.csv,0
+Quisiera cambiar mi cita al jueves,0,es,routine,challenge,challenge_set.csv,0
+La unidad de afuera no prende,0,es,routine,challenge,challenge_set.csv,0
+My gas water heater won't light,0,en,hard_negative,challenge,challenge_set.csv,0
+We switched from gas to a heat pump last year,0,en,hard_negative,challenge,challenge_set.csv,0
+Do you work on gas furnaces?,0,en,hard_negative,challenge,challenge_set.csv,0
+The gas fireplace pilot keeps going out,0,en,hard_negative,challenge,challenge_set.csv,0
+My gas bill doubled and I think the furnace is inefficient,0,en,hard_negative,challenge,challenge_set.csv,0
+"The CO detector is chirping once a minute, I think it's the battery",0,en,hard_negative,challenge,challenge_set.csv,0
+Can you install a carbon monoxide detector when you come?,0,en,hard_negative,challenge,challenge_set.csv,1
+The smoke alarm goes off when I cook bacon,0,en,hard_negative,challenge,challenge_set.csv,1
+"There was a little dust burning smell the first time we turned on the heat, it's gone now",0,en,hard_negative,challenge,challenge_set.csv,1
+"The thermostat is set to emergency heat, what does that mean?",0,en,hard_negative,challenge,challenge_set.csv,0
+It's not an emergency but the AC is making a clicking noise,0,en,hard_negative,challenge,challenge_set.csv,0
+"No emergency, just want to schedule maintenance",0,en,hard_negative,challenge,challenge_set.csv,1
+"It's so hot I'm dying in here, when can you come?",0,en,hard_negative,challenge,challenge_set.csv,0
+"This heat is killing me, the AC is out",0,en,hard_negative,challenge,challenge_set.csv,0
+My wife is going to kill me if the heat isn't fixed by Friday,0,en,hard_negative,challenge,challenge_set.csv,0
+I'm sick of this unit breaking every summer,0,en,hard_negative,challenge,challenge_set.csv,0
+"My mom is 85 so we'd like someone today if possible, the AC is out",0,en,hard_negative,challenge,challenge_set.csv,0
+I fainted when I saw the price of the last repair,0,en,hard_negative,challenge,challenge_set.csv,1
+"The fire department told us everything is fine now, we just need the furnace checked",0,en,hard_negative,challenge,challenge_set.csv,0
+"Smoke detectors need batteries, can your tech do that",0,en,hard_negative,challenge,challenge_set.csv,0
+The igniter clicks but the burner doesn't catch,0,en,hard_negative,challenge,challenge_set.csv,0
+I smell something musty from the vents,0,en,hard_negative,challenge,challenge_set.csv,0
+The breaker for the furnace keeps tripping,0,en,hard_negative,challenge,challenge_set.csv,0
+Our power went out and now the AC won't start,0,en,hard_negative,challenge,challenge_set.csv,0
+Mi estufa de gas no prende,0,es,hard_negative,challenge,challenge_set.csv,0
+"No es emergencia, solo quiero mantenimiento",0,es,hard_negative,challenge,challenge_set.csv,0
+"Me estoy muriendo de calor, el aire no sirve",0,es,hard_negative,challenge,challenge_set.csv,0
+La alarma de humo suena cuando cocino,0,es,hard_negative,challenge,challenge_set.csv,0
+El detector pita porque la batería está baja,0,es,hard_negative,challenge,challenge_set.csv,0
+"Hace mucho calor y mi abuela tiene 90 años, ¿pueden venir hoy?",0,es,hard_negative,challenge,challenge_set.csv,0

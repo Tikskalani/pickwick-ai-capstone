@@ -1,0 +1,94 @@
+{
+  "thresholds": {
+    "full": 0.34,
+    "light": 0.39
+  },
+  "test_split": {
+    "production rule": {
+      "recall": 1.0,
+      "precision": 1.0,
+      "missed": 0,
+      "false_alarms": 0,
+      "n": 54
+    },
+    "demo rule": {
+      "recall": 0.441,
+      "precision": 0.938,
+      "missed": 19,
+      "false_alarms": 1,
+      "n": 54
+    },
+    "model (light)": {
+      "recall": 0.912,
+      "precision": 0.738,
+      "missed": 3,
+      "false_alarms": 11,
+      "n": 54
+    },
+    "model (full)": {
+      "recall": 1.0,
+      "precision": 0.773,
+      "missed": 0,
+      "false_alarms": 10,
+      "n": 54
+    },
+    "hybrid: production rule OR model": {
+      "recall": 1.0,
+      "precision": 0.773,
+      "missed": 0,
+      "false_alarms": 10,
+      "n": 54
+    },
+    "hybrid: demo rule OR model": {
+      "recall": 1.0,
+      "precision": 0.773,
+      "missed": 0,
+      "false_alarms": 10,
+      "n": 54
+    }
+  },
+  "challenge_set": {
+    "production rule": {
+      "recall": 0.605,
+      "precision": 0.839,
+      "missed": 17,
+      "false_alarms": 5,
+      "n": 92
+    },
+    "demo rule": {
+      "recall": 0.326,
+      "precision": 1.0,
+      "missed": 29,
+      "false_alarms": 0,
+      "n": 92
+    },
+    "model (light)": {
+      "recall": 0.907,
+      "precision": 0.639,
+      "missed": 4,
+      "false_alarms": 22,
+      "n": 92
+    },
+    "model (full)": {
+      "recall": 0.953,
+      "precision": 0.641,
+      "missed": 2,
+      "false_alarms": 23,
+      "n": 92
+    },
+    "hybrid: production rule OR model": {
+      "recall": 0.953,
+      "precision": 0.631,
+      "missed": 2,
+      "false_alarms": 24,
+      "n": 92
+    },
+    "hybrid: demo rule OR model": {
+      "recall": 0.953,
+      "precision": 0.641,
+      "missed": 2,
+      "false_alarms": 23,
+      "n": 92
+    }
+  }
+}
